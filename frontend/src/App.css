@@ -1,0 +1,24 @@
+.App {
+  text-align: left;
+}
+
+/* React Flow custom styles */
+.react-flow__node-input,
+.react-flow__node-output {
+  border: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+}
+
+.react-flow__handle {
+  border: 2px solid #fff !important;
+  background: #555 !important;
+}
+
+.react-flow__handle-connecting {
+  background: #ff6060 !important;
+}
+
+.react-flow__handle-valid {
+  background: #55dd99 !important;
+}
